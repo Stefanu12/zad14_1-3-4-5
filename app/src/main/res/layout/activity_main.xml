@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <EditText
+        android:id="@+id/titleInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Tytuł notatki" />
+
+    <EditText
+        android:id="@+id/noteInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Treść notatki" />
+
+    <Button
+        android:id="@+id/saveBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Zapisz notatkę" />
+
+    <EditText
+        android:id="@+id/idDel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="ID notatki do usunięcia"
+        android:inputType="number" />
+
+    <Button
+        android:id="@+id/delBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Usuń notatkę" />
+
+    <EditText
+        android:id="@+id/idUpd"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="ID notatki do aktualizacji"
+        android:inputType="number" />
+
+    <EditText
+        android:id="@+id/newNote"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nowa treść notatki" />
+
+    <Button
+        android:id="@+id/updBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Aktualizuj notatkę" />
+
+    <TextView
+        android:id="@+id/notesDisplay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="16dp"
+        android:textSize="16sp"
+        android:textColor="#000000" />
+</LinearLayout>
